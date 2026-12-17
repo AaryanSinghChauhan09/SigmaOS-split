@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - split(1)-compatible file splitter
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-split-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
