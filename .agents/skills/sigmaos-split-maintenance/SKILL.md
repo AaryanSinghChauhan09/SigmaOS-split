@@ -1,6 +1,6 @@
 ---
 name: sigmaos-split-maintenance
-description: Maintain SigmaOS-split (system): split(1)-compatible file splitter
+description: "Maintain SigmaOS-split (system): split(1)-compatible file splitter"
 ---
 
 # SigmaOS-split Maintenance & Parity Skill
