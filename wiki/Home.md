@@ -4,7 +4,7 @@ split(1)-compatible file splitter
 
 ## Overview
 
-`SigmaOS-split` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-split` — split(1)-compatible file splitter. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
