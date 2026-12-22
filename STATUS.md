@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  split
+- Provides:  `split`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
